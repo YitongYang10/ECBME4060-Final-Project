@@ -1,0 +1,5 @@
+file,input_rows,archived_reference_exists,sha_equal,regenerated_by_prediction_pipeline
+TCGA_LGG_inclusion_audit.csv,514,True,True,False
+TCGA_GBM_inclusion_audit.csv,153,True,True,False
+CGGA_II_III_inclusion_audit.csv,422,True,True,False
+CGGA_IV_inclusion_audit.csv,422,True,True,False

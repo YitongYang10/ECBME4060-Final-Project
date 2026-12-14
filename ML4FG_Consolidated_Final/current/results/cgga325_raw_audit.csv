@@ -1,0 +1,7 @@
+check,status,value
+archive_SHA256,pass,78f1549f5d369f2381fa11501855929d4b5e493a2d129a3c81af2f522afb186b
+raw_gene_rows,pass,24326
+raw_sample_columns,pass,325
+primary_samples_matched,pass,229
+signature_gene_coverage,pass,14
+max_z_score_reconstruction_error,pass,7.105427357601002e-15

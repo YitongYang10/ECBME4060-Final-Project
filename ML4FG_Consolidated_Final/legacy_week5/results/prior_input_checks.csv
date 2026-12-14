@@ -1,0 +1,7 @@
+file,matches_prior_manifest
+CGGA_IV_model_data.csv,True
+CGGA_model_data.csv,True
+GBM_model_data.csv,True
+LGG_model_data.csv,True
+neftel_signature_detection_by_gene.csv,True
+signature_definition.json,True

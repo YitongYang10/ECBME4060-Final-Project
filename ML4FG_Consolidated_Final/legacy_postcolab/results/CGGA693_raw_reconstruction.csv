@@ -1,0 +1,3 @@
+dataset,n,events,expression_columns,max_abs_difference,QC_flags,corrected_n,corrected_events,rescued_whitespace,status
+CGGA_model_data.csv,266,98,33,1.7763568394002505e-15,36,270,99,4,legacy matched; whitespace fix evaluated separately
+CGGA_IV_model_data.csv,132,109,33,1.7763568394002505e-15,26,133,110,1,legacy matched; whitespace fix evaluated separately

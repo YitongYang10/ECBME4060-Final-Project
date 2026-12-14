@@ -1,0 +1,5 @@
+cohort,raw_genes,raw_samples,eligible,events,matched_ids,max_abs_numeric_error
+lgg,20530.0,530.0,510.0,125.0,510,0.0
+gbm,20530.0,172.0,153.0,121.0,153,0.0
+CGGA325,24326.0,325.0,229.0,138.0,229,7.105427357601002e-15
+WHO2021 annotated TCGA,,,,,634,

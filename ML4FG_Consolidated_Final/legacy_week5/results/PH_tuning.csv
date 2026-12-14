@@ -1,0 +1,53 @@
+run,model,repeat,fold,ridge,group,interaction_ridge,inner_C,max_residual
+PH_exploratory,WHO + Ridge,-1,-1,0.001,0.0,0.0,0.7965237846314689,1.5777746300608898e-07
+PH_exploratory,WHO + Ridge,-1,-1,0.01,0.0,0.0,0.8059330893883951,1.453639707014575e-07
+PH_exploratory,WHO + Ridge,-1,-1,0.1,0.0,0.0,0.8256664924202822,1.249123010842873e-07
+PH_exploratory,WHO + Ridge,-1,-1,0.5,0.0,0.0,0.8337689492943021,1.5526176511820866e-07
+PH_exploratory,WHO + Group Cox,-1,-1,0.001,0.0,0.0,0.7965237846314689,1.5777746300608898e-07
+PH_exploratory,WHO + Group Cox,-1,-1,0.001,0.005,0.0,0.8119445896497648,1.6610327624211762e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.001,0.02,0.0,0.8264506011500261,1.6859427482882653e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.001,0.08,0.0,0.8364479874542603,1.9458562021767174e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.01,0.0,0.0,0.8059330893883951,1.453639707014575e-07
+PH_exploratory,WHO + Group Cox,-1,-1,0.01,0.005,0.0,0.8148196549921589,1.8758100969560358e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.01,0.02,0.0,0.8269733403031887,1.7634094696908147e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.01,0.08,0.0,0.8364479874542603,1.9292838501693706e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.1,0.0,0.0,0.8256664924202822,1.249123010842873e-07
+PH_exploratory,WHO + Group Cox,-1,-1,0.1,0.005,0.0,0.82723470987977,1.8046339460274595e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.1,0.02,0.0,0.8319393622582332,1.900081083656629e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.1,0.08,0.0,0.8364479874542603,1.7946832831466188e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.5,0.0,0.0,0.8337689492943021,1.5526176511820866e-07
+PH_exploratory,WHO + Group Cox,-1,-1,0.5,0.005,0.0,0.8336382645060115,1.8699936441328051e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.5,0.02,0.0,0.8357292211186618,1.9311547937067203e-06
+PH_exploratory,WHO + Group Cox,-1,-1,0.5,0.08,0.0,0.8364479874542603,1.8037463099873056e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.0,0.1,0.7992681651855724,1.8530209173607906e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.0,1.0,0.7969158389963408,1.8424468255237385e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.02,0.1,0.8280188186095139,1.9381842408278345e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.02,1.0,0.8264506011500261,1.9549851822073754e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.0,0.1,0.80893883951908,1.82194408261129e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.0,1.0,0.8058024046001045,1.945324372064984e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.02,0.1,0.8274960794563513,1.942662947091604e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.02,1.0,0.82723470987977,1.832581391411469e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.0,0.1,0.8260585467851542,1.705276423029714e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.0,1.0,0.8260585467851542,1.3784660467947019e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.02,0.1,0.8322007318348145,1.8482366133075203e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.02,1.0,0.8318086774699425,1.9653297385963194e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.0,0.1,0.8328541557762676,1.0920398484034595e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.0,1.0,0.8348144276006273,8.074001629693793e-08
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.02,0.1,0.8352064819654992,1.96406271277493e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.02,1.0,0.8357292211186618,1.9974157195758114e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.0,inf,0.7965237846314689,1.5777746300608898e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.005,inf,0.8119445896497648,1.6610327624211762e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.02,inf,0.8264506011500261,1.6859427482882653e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.001,0.08,inf,0.8364479874542603,1.9458562021767174e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.0,inf,0.8059330893883951,1.453639707014575e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.005,inf,0.8148196549921589,1.8758100969560358e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.02,inf,0.8269733403031887,1.7634094696908147e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.01,0.08,inf,0.8364479874542603,1.9292838501693706e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.0,inf,0.8256664924202822,1.249123010842873e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.005,inf,0.82723470987977,1.8046339460274595e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.02,inf,0.8319393622582332,1.900081083656629e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.1,0.08,inf,0.8364479874542603,1.7946832831466188e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.0,inf,0.8337689492943021,1.5526176511820866e-07
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.005,inf,0.8336382645060115,1.8699936441328051e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.02,inf,0.8357292211186618,1.9311547937067203e-06
+PH_exploratory,WHO + context interaction,-1,-1,0.5,0.08,inf,0.8364479874542603,1.8037463099873056e-06

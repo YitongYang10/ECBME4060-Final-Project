@@ -1,0 +1,97 @@
+cohort,model,policy,tau,brier,mean_survival
+CGGA325,Clinical,Frozen source,365.0,0.06128631375011352,0.9569347407208055
+CGGA325,Clinical,Frozen source,1095.0,0.13722986244273253,0.8198812494952962
+CGGA325,Clinical,Target baseline + source-scale gene adaptation,365.0,0.05860672753469066,0.9269548929006439
+CGGA325,Clinical,Target baseline + source-scale gene adaptation,1095.0,0.14051729441663335,0.7665184486535414
+CGGA325,Clinical,Target baseline recalibration,365.0,0.05860672753469066,0.9269548929006439
+CGGA325,Clinical,Target baseline recalibration,1095.0,0.14051729441663335,0.7665184486535414
+CGGA325,Equal score,Frozen source,365.0,0.476500482173782,0.3074621037721071
+CGGA325,Equal score,Frozen source,1095.0,0.738620855869662,0.019213727430555015
+CGGA325,Equal score,Target baseline + source-scale gene adaptation,365.0,0.05556830040142093,0.9266904207284118
+CGGA325,Equal score,Target baseline + source-scale gene adaptation,1095.0,0.125819552320888,0.7722160762855896
+CGGA325,Equal score,Target baseline recalibration,365.0,0.055150281979650995,0.9267177443961739
+CGGA325,Equal score,Target baseline recalibration,1095.0,0.126581173326799,0.7692424241791679
+CGGA325,Group Cox,Frozen source,365.0,0.490839257818576,0.2990332721089679
+CGGA325,Group Cox,Frozen source,1095.0,0.7459679917829232,0.016392045983246215
+CGGA325,Group Cox,Target baseline + source-scale gene adaptation,365.0,0.05111292418756634,0.9273918095134623
+CGGA325,Group Cox,Target baseline + source-scale gene adaptation,1095.0,0.11909206701796311,0.7693676172287671
+CGGA325,Group Cox,Target baseline recalibration,365.0,0.051893395455689516,0.9271080950291504
+CGGA325,Group Cox,Target baseline recalibration,1095.0,0.12100192632990739,0.7685991191123974
+CGGA325,Ridge,Frozen source,365.0,0.490839257818576,0.2990332721089679
+CGGA325,Ridge,Frozen source,1095.0,0.7459679917829232,0.016392045983246215
+CGGA325,Ridge,Target baseline + source-scale gene adaptation,365.0,0.05111292418756634,0.9273918095134623
+CGGA325,Ridge,Target baseline + source-scale gene adaptation,1095.0,0.11909206701796311,0.7693676172287671
+CGGA325,Ridge,Target baseline recalibration,365.0,0.051893395455689516,0.9271080950291504
+CGGA325,Ridge,Target baseline recalibration,1095.0,0.12100192632990739,0.7685991191123974
+CGGA325_IDH_matched,IDH + Clinical,Frozen source,365.0,0.05621137990354359,0.946500845188594
+CGGA325_IDH_matched,IDH + Clinical,Frozen source,1095.0,0.1218254208745335,0.7764910518740727
+CGGA325_IDH_matched,IDH + Clinical,Target baseline + source-scale gene adaptation,365.0,0.05452102955507959,0.9275087373189348
+CGGA325_IDH_matched,IDH + Clinical,Target baseline + source-scale gene adaptation,1095.0,0.12593393662602229,0.7683118065533074
+CGGA325_IDH_matched,IDH + Clinical,Target baseline recalibration,365.0,0.05452102955507959,0.9275087373189348
+CGGA325_IDH_matched,IDH + Clinical,Target baseline recalibration,1095.0,0.12593393662602229,0.7683118065533074
+CGGA325_IDH_matched,IDH + Equal score,Frozen source,365.0,0.13348664938567656,0.7017725661848903
+CGGA325_IDH_matched,IDH + Equal score,Frozen source,1095.0,0.36898640787893,0.29408935454316615
+CGGA325_IDH_matched,IDH + Equal score,Target baseline + source-scale gene adaptation,365.0,0.053950500505535806,0.9270391584613511
+CGGA325_IDH_matched,IDH + Equal score,Target baseline + source-scale gene adaptation,1095.0,0.1190410527310419,0.771059644507949
+CGGA325_IDH_matched,IDH + Equal score,Target baseline recalibration,365.0,0.0537683706046656,0.92707536784861
+CGGA325_IDH_matched,IDH + Equal score,Target baseline recalibration,1095.0,0.12054881401035532,0.7696068667918338
+CGGA325_IDH_matched,IDH + Group Cox,Frozen source,365.0,0.05621141630098485,0.9465008786660233
+CGGA325_IDH_matched,IDH + Group Cox,Frozen source,1095.0,0.12182563375973426,0.7764910072635971
+CGGA325_IDH_matched,IDH + Group Cox,Target baseline + source-scale gene adaptation,365.0,0.05452105726014963,0.927508747710185
+CGGA325_IDH_matched,IDH + Group Cox,Target baseline + source-scale gene adaptation,1095.0,0.12593413961278566,0.7683117192374269
+CGGA325_IDH_matched,IDH + Group Cox,Target baseline recalibration,365.0,0.05452105726014963,0.927508747710185
+CGGA325_IDH_matched,IDH + Group Cox,Target baseline recalibration,1095.0,0.12593413961278566,0.7683117192374269
+CGGA325_IDH_matched,IDH + Ridge,Frozen source,365.0,0.08244065819082233,0.8007160416581727
+CGGA325_IDH_matched,IDH + Ridge,Frozen source,1095.0,0.23597402598080794,0.45275821290774326
+CGGA325_IDH_matched,IDH + Ridge,Target baseline + source-scale gene adaptation,365.0,0.05327226748041381,0.9272682373430973
+CGGA325_IDH_matched,IDH + Ridge,Target baseline + source-scale gene adaptation,1095.0,0.1196732791283629,0.7691723662841159
+CGGA325_IDH_matched,IDH + Ridge,Target baseline recalibration,365.0,0.05357273930706594,0.9272585374019648
+CGGA325_IDH_matched,IDH + Ridge,Target baseline recalibration,1095.0,0.12104464238715812,0.768865417977261
+CGGA693_IDH_matched,IDH + Clinical,Frozen source,365.0,0.05840419557909376,0.9546705372699563
+CGGA693_IDH_matched,IDH + Clinical,Frozen source,1095.0,0.14232721092216427,0.786006333211702
+CGGA693_IDH_matched,IDH + Clinical,Target baseline + source-scale gene adaptation,365.0,0.059230571421600514,0.9382933258489663
+CGGA693_IDH_matched,IDH + Clinical,Target baseline + source-scale gene adaptation,1095.0,0.14241285337662427,0.7770230989050508
+CGGA693_IDH_matched,IDH + Clinical,Target baseline recalibration,365.0,0.059230571421600514,0.9382933258489663
+CGGA693_IDH_matched,IDH + Clinical,Target baseline recalibration,1095.0,0.14241285337662427,0.7770230989050508
+CGGA693_IDH_matched,IDH + Equal score,Frozen source,365.0,0.1661069931075601,0.6512659691877307
+CGGA693_IDH_matched,IDH + Equal score,Frozen source,1095.0,0.5017949720096272,0.18268694089586796
+CGGA693_IDH_matched,IDH + Equal score,Target baseline + source-scale gene adaptation,365.0,0.061509351087963515,0.9397916890945376
+CGGA693_IDH_matched,IDH + Equal score,Target baseline + source-scale gene adaptation,1095.0,0.13939421207711722,0.7871002068627421
+CGGA693_IDH_matched,IDH + Equal score,Target baseline recalibration,365.0,0.06221952399184637,0.9406732096536472
+CGGA693_IDH_matched,IDH + Equal score,Target baseline recalibration,1095.0,0.14048842301797404,0.7917984042165411
+CGGA693_IDH_matched,IDH + Group Cox,Frozen source,365.0,0.05840422424358627,0.9546706353923741
+CGGA693_IDH_matched,IDH + Group Cox,Frozen source,1095.0,0.14232750225419924,0.7860066824561883
+CGGA693_IDH_matched,IDH + Group Cox,Target baseline + source-scale gene adaptation,365.0,0.059230605190628116,0.9382933342313889
+CGGA693_IDH_matched,IDH + Group Cox,Target baseline + source-scale gene adaptation,1095.0,0.14241310897239787,0.7770232182256906
+CGGA693_IDH_matched,IDH + Group Cox,Target baseline recalibration,365.0,0.059230605190628116,0.9382933342313889
+CGGA693_IDH_matched,IDH + Group Cox,Target baseline recalibration,1095.0,0.14241310897239787,0.7770232182256906
+CGGA693_IDH_matched,IDH + Ridge,Frozen source,365.0,0.09246390125638658,0.800052430705109
+CGGA693_IDH_matched,IDH + Ridge,Frozen source,1095.0,0.30161841289063757,0.3735892661736567
+CGGA693_IDH_matched,IDH + Ridge,Target baseline + source-scale gene adaptation,365.0,0.061071972510598704,0.9394421617895803
+CGGA693_IDH_matched,IDH + Ridge,Target baseline + source-scale gene adaptation,1095.0,0.13904390891323862,0.7842070810681602
+CGGA693_IDH_matched,IDH + Ridge,Target baseline recalibration,365.0,0.06224983277661252,0.9410492510503661
+CGGA693_IDH_matched,IDH + Ridge,Target baseline recalibration,1095.0,0.14109863098838613,0.7933558336995511
+CGGA693_all,Clinical,Frozen source,365.0,0.05875281331397036,0.9553864554648261
+CGGA693_all,Clinical,Frozen source,1095.0,0.16668470340227226,0.8068622997186338
+CGGA693_all,Clinical,Target baseline + source-scale gene adaptation,365.0,0.05975825473101341,0.9411579815474354
+CGGA693_all,Clinical,Target baseline + source-scale gene adaptation,1095.0,0.16726827618846735,0.7965031051256415
+CGGA693_all,Clinical,Target baseline recalibration,365.0,0.05975825473101341,0.9411579815474354
+CGGA693_all,Clinical,Target baseline recalibration,1095.0,0.16726827618846735,0.7965031051256415
+CGGA693_all,Equal score,Frozen source,365.0,0.6818016155642957,0.16839361208965184
+CGGA693_all,Equal score,Frozen source,1095.0,0.767744291174187,0.009475663385476498
+CGGA693_all,Equal score,Target baseline + source-scale gene adaptation,365.0,0.06209096023734796,0.9433226184656529
+CGGA693_all,Equal score,Target baseline + source-scale gene adaptation,1095.0,0.15851417156136866,0.8091975220457542
+CGGA693_all,Equal score,Target baseline recalibration,365.0,0.06287763419328568,0.9445038836920991
+CGGA693_all,Equal score,Target baseline recalibration,1095.0,0.15985392499484127,0.8146275500481805
+CGGA693_all,Group Cox,Frozen source,365.0,0.6434856278320682,0.19575155385791082
+CGGA693_all,Group Cox,Frozen source,1095.0,0.7680912416413652,0.00921192337832924
+CGGA693_all,Group Cox,Target baseline + source-scale gene adaptation,365.0,0.061595187725175186,0.9438972982790759
+CGGA693_all,Group Cox,Target baseline + source-scale gene adaptation,1095.0,0.14886424988051816,0.8082082069416074
+CGGA693_all,Group Cox,Target baseline recalibration,365.0,0.06411228945575644,0.9492453568699022
+CGGA693_all,Group Cox,Target baseline recalibration,1095.0,0.15958656173448477,0.8344807950297486
+CGGA693_all,Ridge,Frozen source,365.0,0.6434856278320682,0.19575155385791082
+CGGA693_all,Ridge,Frozen source,1095.0,0.7680912416413652,0.00921192337832924
+CGGA693_all,Ridge,Target baseline + source-scale gene adaptation,365.0,0.061595187725175186,0.9438972982790759
+CGGA693_all,Ridge,Target baseline + source-scale gene adaptation,1095.0,0.14886424988051816,0.8082082069416074
+CGGA693_all,Ridge,Target baseline recalibration,365.0,0.06411228945575644,0.9492453568699022
+CGGA693_all,Ridge,Target baseline recalibration,1095.0,0.15958656173448477,0.8344807950297486

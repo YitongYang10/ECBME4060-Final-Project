@@ -1,0 +1,25 @@
+WHO_matched 478 113
+  repeat 1 done
+  repeat 2 done
+  repeat 3 done
+IDH_matched 508 125
+  repeat 1 done
+  repeat 2 done
+  repeat 3 done
+WHO_purity_matched 473 113
+  repeat 1 done
+  repeat 2 done
+  repeat 3 done
+CGGA693_all done
+CGGA693_IDH_matched done
+CGGA325 done
+CGGA325_IDH_matched done
+FINISHED 375 outer fits
+paired bootstrap groups 20
+12 independent IPCW/AUC checks passed
+PH exploratory complete
+audit checks passed
+Calibration prediction reconstruction and Brier checks passed 750
+External calibration complete
+Figures generated
+Replay complete. Compare replay/results with results; original archive not overwritten.

@@ -1,0 +1,6 @@
+check,value
+gradient finite difference,1.6639640774992906e-07
+reference Breslow coefficients,2.599094807570479e-07
+independent Harrell tie cases,20.0
+train-only transforms invariant,1.0
+disabled interaction equals additive,1.0

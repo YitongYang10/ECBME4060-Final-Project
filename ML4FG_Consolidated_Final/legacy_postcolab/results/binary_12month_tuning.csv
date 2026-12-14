@@ -1,0 +1,769 @@
+run,repeat,fold,model,C,inner_brier
+WHO_matched,0,0,clinical,0.01,0.04015556100134116
+WHO_matched,0,0,clinical,0.1,0.03863002893705591
+WHO_matched,0,0,clinical,1.0,0.03894193704406527
+WHO_matched,0,0,clinical,10.0,0.03950523023776356
+WHO_matched,0,0,equal score,0.01,0.040100421343685494
+WHO_matched,0,0,equal score,0.1,0.038272057108047014
+WHO_matched,0,0,equal score,1.0,0.03858353719933582
+WHO_matched,0,0,equal score,10.0,0.03953095824957702
+WHO_matched,0,0,ridge logistic,0.01,0.03835969042862954
+WHO_matched,0,0,ridge logistic,0.1,0.03678912613115637
+WHO_matched,0,0,ridge logistic,1.0,0.042794023221059706
+WHO_matched,0,0,ridge logistic,10.0,0.05007222418873677
+WHO_matched,0,0,WHO + clinical,0.01,0.03994544830144532
+WHO_matched,0,0,WHO + clinical,0.1,0.0366668167199715
+WHO_matched,0,0,WHO + clinical,1.0,0.03364472036098557
+WHO_matched,0,0,WHO + clinical,10.0,0.03371089927731947
+WHO_matched,0,0,WHO + equal score,0.01,0.03989275531253931
+WHO_matched,0,0,WHO + equal score,0.1,0.03665509723099032
+WHO_matched,0,0,WHO + equal score,1.0,0.034285062770745556
+WHO_matched,0,0,WHO + equal score,10.0,0.033718886493470816
+WHO_matched,0,0,WHO + ridge logistic,0.01,0.038221621207168356
+WHO_matched,0,0,WHO + ridge logistic,0.1,0.036681313076240486
+WHO_matched,0,0,WHO + ridge logistic,1.0,0.04283561713075353
+WHO_matched,0,0,WHO + ridge logistic,10.0,0.05202051632310762
+WHO_matched,0,1,clinical,0.01,0.04966240334602325
+WHO_matched,0,1,clinical,0.1,0.046539892064770515
+WHO_matched,0,1,clinical,1.0,0.045450633018714194
+WHO_matched,0,1,clinical,10.0,0.04555986664055514
+WHO_matched,0,1,equal score,0.01,0.04953197652732592
+WHO_matched,0,1,equal score,0.1,0.04590848721414301
+WHO_matched,0,1,equal score,1.0,0.04513872869130065
+WHO_matched,0,1,equal score,10.0,0.04572556246710608
+WHO_matched,0,1,ridge logistic,0.01,0.046694332714649976
+WHO_matched,0,1,ridge logistic,0.1,0.0418416021621788
+WHO_matched,0,1,ridge logistic,1.0,0.04662812376826712
+WHO_matched,0,1,ridge logistic,10.0,0.05290212719533074
+WHO_matched,0,1,WHO + clinical,0.01,0.04945453852815729
+WHO_matched,0,1,WHO + clinical,0.1,0.04477402995721989
+WHO_matched,0,1,WHO + clinical,1.0,0.04158551041937945
+WHO_matched,0,1,WHO + clinical,10.0,0.04179471697376666
+WHO_matched,0,1,WHO + equal score,0.01,0.049331494477162945
+WHO_matched,0,1,WHO + equal score,0.1,0.04477398271344591
+WHO_matched,0,1,WHO + equal score,1.0,0.04312171429034972
+WHO_matched,0,1,WHO + equal score,10.0,0.043495178677876216
+WHO_matched,0,1,WHO + ridge logistic,0.01,0.04660539312773441
+WHO_matched,0,1,WHO + ridge logistic,0.1,0.04201619259798558
+WHO_matched,0,1,WHO + ridge logistic,1.0,0.047099810781679435
+WHO_matched,0,1,WHO + ridge logistic,10.0,0.055754472368026296
+WHO_matched,0,2,clinical,0.01,0.047148301840435024
+WHO_matched,0,2,clinical,0.1,0.043982096768860855
+WHO_matched,0,2,clinical,1.0,0.04277588289575723
+WHO_matched,0,2,clinical,10.0,0.042857176482108746
+WHO_matched,0,2,equal score,0.01,0.04702560180720603
+WHO_matched,0,2,equal score,0.1,0.04321828416470441
+WHO_matched,0,2,equal score,1.0,0.041707663727070916
+WHO_matched,0,2,equal score,10.0,0.041796717494519305
+WHO_matched,0,2,ridge logistic,0.01,0.04438722577334161
+WHO_matched,0,2,ridge logistic,0.1,0.0422102337843343
+WHO_matched,0,2,ridge logistic,1.0,0.048674593144115465
+WHO_matched,0,2,ridge logistic,10.0,0.06043521343989139
+WHO_matched,0,2,WHO + clinical,0.01,0.0469593249997955
+WHO_matched,0,2,WHO + clinical,0.1,0.04256772346100932
+WHO_matched,0,2,WHO + clinical,1.0,0.040905297972493204
+WHO_matched,0,2,WHO + clinical,10.0,0.04165982729515269
+WHO_matched,0,2,WHO + equal score,0.01,0.04684101178075601
+WHO_matched,0,2,WHO + equal score,0.1,0.04229983332275499
+WHO_matched,0,2,WHO + equal score,1.0,0.0414478641652685
+WHO_matched,0,2,WHO + equal score,10.0,0.04228700387486239
+WHO_matched,0,2,WHO + ridge logistic,0.01,0.044286000663375714
+WHO_matched,0,2,WHO + ridge logistic,0.1,0.04230212400209075
+WHO_matched,0,2,WHO + ridge logistic,1.0,0.04850814326350076
+WHO_matched,0,2,WHO + ridge logistic,10.0,0.05933438490439693
+WHO_matched,0,3,clinical,0.01,0.05196828541878042
+WHO_matched,0,3,clinical,0.1,0.048237162557422525
+WHO_matched,0,3,clinical,1.0,0.048710319947668314
+WHO_matched,0,3,clinical,10.0,0.04995265310915089
+WHO_matched,0,3,equal score,0.01,0.051758344726822864
+WHO_matched,0,3,equal score,0.1,0.0467048584424686
+WHO_matched,0,3,equal score,1.0,0.04639932150231301
+WHO_matched,0,3,equal score,10.0,0.04786824279396648
+WHO_matched,0,3,ridge logistic,0.01,0.04744466191131989
+WHO_matched,0,3,ridge logistic,0.1,0.04419488008549649
+WHO_matched,0,3,ridge logistic,1.0,0.05189452158559222
+WHO_matched,0,3,ridge logistic,10.0,0.06032287520256305
+WHO_matched,0,3,WHO + clinical,0.01,0.051572969884737564
+WHO_matched,0,3,WHO + clinical,0.1,0.04477368671725746
+WHO_matched,0,3,WHO + clinical,1.0,0.04089867150536291
+WHO_matched,0,3,WHO + clinical,10.0,0.04114970183231104
+WHO_matched,0,3,WHO + equal score,0.01,0.05137393751767729
+WHO_matched,0,3,WHO + equal score,0.1,0.04437297307358049
+WHO_matched,0,3,WHO + equal score,1.0,0.04277049138274508
+WHO_matched,0,3,WHO + equal score,10.0,0.04388657411484525
+WHO_matched,0,3,WHO + ridge logistic,0.01,0.04726020142094848
+WHO_matched,0,3,WHO + ridge logistic,0.1,0.0441186136859675
+WHO_matched,0,3,WHO + ridge logistic,1.0,0.05132544517250162
+WHO_matched,0,3,WHO + ridge logistic,10.0,0.05974846825266322
+WHO_matched,0,4,clinical,0.01,0.05438518452757348
+WHO_matched,0,4,clinical,0.1,0.04995775610781372
+WHO_matched,0,4,clinical,1.0,0.04917712378857358
+WHO_matched,0,4,clinical,10.0,0.04952913397276162
+WHO_matched,0,4,equal score,0.01,0.054213010812823176
+WHO_matched,0,4,equal score,0.1,0.04882219653021152
+WHO_matched,0,4,equal score,1.0,0.04734471406625668
+WHO_matched,0,4,equal score,10.0,0.04764952044028333
+WHO_matched,0,4,ridge logistic,0.01,0.05044479217457847
+WHO_matched,0,4,ridge logistic,0.1,0.04730654266049015
+WHO_matched,0,4,ridge logistic,1.0,0.05882472545640368
+WHO_matched,0,4,ridge logistic,10.0,0.0675318392836027
+WHO_matched,0,4,WHO + clinical,0.01,0.05395049868710263
+WHO_matched,0,4,WHO + clinical,0.1,0.04673193429540595
+WHO_matched,0,4,WHO + clinical,1.0,0.04308134742248429
+WHO_matched,0,4,WHO + clinical,10.0,0.04340808498813787
+WHO_matched,0,4,WHO + equal score,0.01,0.053791677876932016
+WHO_matched,0,4,WHO + equal score,0.1,0.04668570603562413
+WHO_matched,0,4,WHO + equal score,1.0,0.044712443026105164
+WHO_matched,0,4,WHO + equal score,10.0,0.04568149231913391
+WHO_matched,0,4,WHO + ridge logistic,0.01,0.05024821576121263
+WHO_matched,0,4,WHO + ridge logistic,0.1,0.04739149057923539
+WHO_matched,0,4,WHO + ridge logistic,1.0,0.05893667264441851
+WHO_matched,0,4,WHO + ridge logistic,10.0,0.06730313887143917
+WHO_matched,1,0,clinical,0.01,0.0468680209159713
+WHO_matched,1,0,clinical,0.1,0.043707022191755644
+WHO_matched,1,0,clinical,1.0,0.04210421722250229
+WHO_matched,1,0,clinical,10.0,0.04204967717335917
+WHO_matched,1,0,equal score,0.01,0.04673293477974256
+WHO_matched,1,0,equal score,0.1,0.04312131331938943
+WHO_matched,1,0,equal score,1.0,0.0430358870642522
+WHO_matched,1,0,equal score,10.0,0.044023624797052054
+WHO_matched,1,0,ridge logistic,0.01,0.043795444328888024
+WHO_matched,1,0,ridge logistic,0.1,0.04376739721401519
+WHO_matched,1,0,ridge logistic,1.0,0.05468157683584535
+WHO_matched,1,0,ridge logistic,10.0,0.062151075777826824
+WHO_matched,1,0,WHO + clinical,0.01,0.046603542647732636
+WHO_matched,1,0,WHO + clinical,0.1,0.04175898620880252
+WHO_matched,1,0,WHO + clinical,1.0,0.038826239388553264
+WHO_matched,1,0,WHO + clinical,10.0,0.0393592620942369
+WHO_matched,1,0,WHO + equal score,0.01,0.0464778617462518
+WHO_matched,1,0,WHO + equal score,0.1,0.04199911515664547
+WHO_matched,1,0,WHO + equal score,1.0,0.04297129827332787
+WHO_matched,1,0,WHO + equal score,10.0,0.04566408453194374
+WHO_matched,1,0,WHO + ridge logistic,0.01,0.04368401348445394
+WHO_matched,1,0,WHO + ridge logistic,0.1,0.044145852910425144
+WHO_matched,1,0,WHO + ridge logistic,1.0,0.05591389682541764
+WHO_matched,1,0,WHO + ridge logistic,10.0,0.061618620172505446
+WHO_matched,1,1,clinical,0.01,0.04970404093659029
+WHO_matched,1,1,clinical,0.1,0.046954009370335024
+WHO_matched,1,1,clinical,1.0,0.04655992918632365
+WHO_matched,1,1,clinical,10.0,0.04696857905408469
+WHO_matched,1,1,equal score,0.01,0.04961960222351272
+WHO_matched,1,1,equal score,0.1,0.04653644201244186
+WHO_matched,1,1,equal score,1.0,0.04622659220516964
+WHO_matched,1,1,equal score,10.0,0.04670927386577319
+WHO_matched,1,1,ridge logistic,0.01,0.046799083092664916
+WHO_matched,1,1,ridge logistic,0.1,0.043803237033648634
+WHO_matched,1,1,ridge logistic,1.0,0.05254688771991195
+WHO_matched,1,1,ridge logistic,10.0,0.05895083211416427
+WHO_matched,1,1,WHO + clinical,0.01,0.04950223787729052
+WHO_matched,1,1,WHO + clinical,0.1,0.045553498406617404
+WHO_matched,1,1,WHO + clinical,1.0,0.044448616787386125
+WHO_matched,1,1,WHO + clinical,10.0,0.044975696067039904
+WHO_matched,1,1,WHO + equal score,0.01,0.04942330557410246
+WHO_matched,1,1,WHO + equal score,0.1,0.04551385650177667
+WHO_matched,1,1,WHO + equal score,1.0,0.0445645364088302
+WHO_matched,1,1,WHO + equal score,10.0,0.04451713026330508
+WHO_matched,1,1,WHO + ridge logistic,0.01,0.04670499085618681
+WHO_matched,1,1,WHO + ridge logistic,0.1,0.04421077058352869
+WHO_matched,1,1,WHO + ridge logistic,1.0,0.05329286953101902
+WHO_matched,1,1,WHO + ridge logistic,10.0,0.06260325523690369
+WHO_matched,1,2,clinical,0.01,0.04475187314906152
+WHO_matched,1,2,clinical,0.1,0.04062725968462279
+WHO_matched,1,2,clinical,1.0,0.03801911374766226
+WHO_matched,1,2,clinical,10.0,0.03802830490627985
+WHO_matched,1,2,equal score,0.01,0.04467054055100763
+WHO_matched,1,2,equal score,0.1,0.04002407416716643
+WHO_matched,1,2,equal score,1.0,0.03638594089488479
+WHO_matched,1,2,equal score,10.0,0.035995898881874606
+WHO_matched,1,2,ridge logistic,0.01,0.04242688274712573
+WHO_matched,1,2,ridge logistic,0.1,0.036853779999183066
+WHO_matched,1,2,ridge logistic,1.0,0.03561592272845241
+WHO_matched,1,2,ridge logistic,10.0,0.04045755774610973
+WHO_matched,1,2,WHO + clinical,0.01,0.04447738521429131
+WHO_matched,1,2,WHO + clinical,0.1,0.03825841412894377
+WHO_matched,1,2,WHO + clinical,1.0,0.032773126301245785
+WHO_matched,1,2,WHO + clinical,10.0,0.0323913157976912
+WHO_matched,1,2,WHO + equal score,0.01,0.04440129108083296
+WHO_matched,1,2,WHO + equal score,0.1,0.038206678547883406
+WHO_matched,1,2,WHO + equal score,1.0,0.033709373751002976
+WHO_matched,1,2,WHO + equal score,10.0,0.033967706623367615
+WHO_matched,1,2,WHO + ridge logistic,0.01,0.04225895307512303
+WHO_matched,1,2,WHO + ridge logistic,0.1,0.0367681029295071
+WHO_matched,1,2,WHO + ridge logistic,1.0,0.035675881383243076
+WHO_matched,1,2,WHO + ridge logistic,10.0,0.04063889938244982
+WHO_matched,1,3,clinical,0.01,0.049809882967552864
+WHO_matched,1,3,clinical,0.1,0.047462659283232456
+WHO_matched,1,3,clinical,1.0,0.04816854310488384
+WHO_matched,1,3,clinical,10.0,0.04898721261722492
+WHO_matched,1,3,equal score,0.01,0.0496148951947265
+WHO_matched,1,3,equal score,0.1,0.04637658954151413
+WHO_matched,1,3,equal score,1.0,0.04681776544758128
+WHO_matched,1,3,equal score,10.0,0.047812165156619096
+WHO_matched,1,3,ridge logistic,0.01,0.04598885099833038
+WHO_matched,1,3,ridge logistic,0.1,0.0440637774340468
+WHO_matched,1,3,ridge logistic,1.0,0.05445819527276124
+WHO_matched,1,3,ridge logistic,10.0,0.06356883025459927
+WHO_matched,1,3,WHO + clinical,0.01,0.049558382119267406
+WHO_matched,1,3,WHO + clinical,0.1,0.04546084865750929
+WHO_matched,1,3,WHO + clinical,1.0,0.04374839383098484
+WHO_matched,1,3,WHO + clinical,10.0,0.044206952183221924
+WHO_matched,1,3,WHO + equal score,0.01,0.049367944490707194
+WHO_matched,1,3,WHO + equal score,0.1,0.04501866714748118
+WHO_matched,1,3,WHO + equal score,1.0,0.04506838136326586
+WHO_matched,1,3,WHO + equal score,10.0,0.046233006132501454
+WHO_matched,1,3,WHO + ridge logistic,0.01,0.04586440952221657
+WHO_matched,1,3,WHO + ridge logistic,0.1,0.04413747440835721
+WHO_matched,1,3,WHO + ridge logistic,1.0,0.05452759318522122
+WHO_matched,1,3,WHO + ridge logistic,10.0,0.06529971131622415
+WHO_matched,1,4,clinical,0.01,0.053183192367319665
+WHO_matched,1,4,clinical,0.1,0.050753474135372324
+WHO_matched,1,4,clinical,1.0,0.05125246837705049
+WHO_matched,1,4,clinical,10.0,0.05189764816128406
+WHO_matched,1,4,equal score,0.01,0.05304704185046782
+WHO_matched,1,4,equal score,0.1,0.05003477332403148
+WHO_matched,1,4,equal score,1.0,0.05088787675618465
+WHO_matched,1,4,equal score,10.0,0.05181296921245859
+WHO_matched,1,4,ridge logistic,0.01,0.04914245417518855
+WHO_matched,1,4,ridge logistic,0.1,0.04379074902439517
+WHO_matched,1,4,ridge logistic,1.0,0.049255209666439904
+WHO_matched,1,4,ridge logistic,10.0,0.06475119590442019
+WHO_matched,1,4,WHO + clinical,0.01,0.0528142812708304
+WHO_matched,1,4,WHO + clinical,0.1,0.04769675313529865
+WHO_matched,1,4,WHO + clinical,1.0,0.04436672533450798
+WHO_matched,1,4,WHO + clinical,10.0,0.04444240907019965
+WHO_matched,1,4,WHO + equal score,0.01,0.05268704523303145
+WHO_matched,1,4,WHO + equal score,0.1,0.047833640941121636
+WHO_matched,1,4,WHO + equal score,1.0,0.045722471850264755
+WHO_matched,1,4,WHO + equal score,10.0,0.04513698412629972
+WHO_matched,1,4,WHO + ridge logistic,0.01,0.04895744630875485
+WHO_matched,1,4,WHO + ridge logistic,0.1,0.043628671342090884
+WHO_matched,1,4,WHO + ridge logistic,1.0,0.04955560004541084
+WHO_matched,1,4,WHO + ridge logistic,10.0,0.06627561575182657
+WHO_matched,2,0,clinical,0.01,0.050224732035614374
+WHO_matched,2,0,clinical,0.1,0.04592033572076205
+WHO_matched,2,0,clinical,1.0,0.04460001567765392
+WHO_matched,2,0,clinical,10.0,0.04507580455677105
+WHO_matched,2,0,equal score,0.01,0.050086797605908805
+WHO_matched,2,0,equal score,0.1,0.04502026267565403
+WHO_matched,2,0,equal score,1.0,0.04345272541381769
+WHO_matched,2,0,equal score,10.0,0.04410823307995037
+WHO_matched,2,0,ridge logistic,0.01,0.046980259434308995
+WHO_matched,2,0,ridge logistic,0.1,0.040722411344007316
+WHO_matched,2,0,ridge logistic,1.0,0.045575676155967006
+WHO_matched,2,0,ridge logistic,10.0,0.060597889771737135
+WHO_matched,2,0,WHO + clinical,0.01,0.049915369677889815
+WHO_matched,2,0,WHO + clinical,0.1,0.04330205454282668
+WHO_matched,2,0,WHO + clinical,1.0,0.038614262402586495
+WHO_matched,2,0,WHO + clinical,10.0,0.03813254289699993
+WHO_matched,2,0,WHO + equal score,0.01,0.04978657668648968
+WHO_matched,2,0,WHO + equal score,0.1,0.04319591169850998
+WHO_matched,2,0,WHO + equal score,1.0,0.03962849875322015
+WHO_matched,2,0,WHO + equal score,10.0,0.0389808017211207
+WHO_matched,2,0,WHO + ridge logistic,0.01,0.04681887352219236
+WHO_matched,2,0,WHO + ridge logistic,0.1,0.04063430083980379
+WHO_matched,2,0,WHO + ridge logistic,1.0,0.045477413211296475
+WHO_matched,2,0,WHO + ridge logistic,10.0,0.05968086846008644
+WHO_matched,2,1,clinical,0.01,0.05002599667520102
+WHO_matched,2,1,clinical,0.1,0.04720927791144911
+WHO_matched,2,1,clinical,1.0,0.04826341771675996
+WHO_matched,2,1,clinical,10.0,0.049421444287876905
+WHO_matched,2,1,equal score,0.01,0.04994496247094655
+WHO_matched,2,1,equal score,0.1,0.046639497727171554
+WHO_matched,2,1,equal score,1.0,0.0473004971543727
+WHO_matched,2,1,equal score,10.0,0.04865647059000743
+WHO_matched,2,1,ridge logistic,0.01,0.046806693388397325
+WHO_matched,2,1,ridge logistic,0.1,0.043645141505411565
+WHO_matched,2,1,ridge logistic,1.0,0.051061341432753045
+WHO_matched,2,1,ridge logistic,10.0,0.05938157805991398
+WHO_matched,2,1,WHO + clinical,0.01,0.049758836244959324
+WHO_matched,2,1,WHO + clinical,0.1,0.04504853994395968
+WHO_matched,2,1,WHO + clinical,1.0,0.04268198731637491
+WHO_matched,2,1,WHO + clinical,10.0,0.043072392989695785
+WHO_matched,2,1,WHO + equal score,0.01,0.04968382354635545
+WHO_matched,2,1,WHO + equal score,0.1,0.04495624416472533
+WHO_matched,2,1,WHO + equal score,1.0,0.04289842795460475
+WHO_matched,2,1,WHO + equal score,10.0,0.04282237212511927
+WHO_matched,2,1,WHO + ridge logistic,0.01,0.046666948884425706
+WHO_matched,2,1,WHO + ridge logistic,0.1,0.0435208631904768
+WHO_matched,2,1,WHO + ridge logistic,1.0,0.05114631502768357
+WHO_matched,2,1,WHO + ridge logistic,10.0,0.06214848385212579
+WHO_matched,2,2,clinical,0.01,0.05379049878725084
+WHO_matched,2,2,clinical,0.1,0.04888585240193111
+WHO_matched,2,2,clinical,1.0,0.047389454588307574
+WHO_matched,2,2,clinical,10.0,0.047524426172546264
+WHO_matched,2,2,equal score,0.01,0.053615204878816325
+WHO_matched,2,2,equal score,0.1,0.04795787364688454
+WHO_matched,2,2,equal score,1.0,0.046847123476358804
+WHO_matched,2,2,equal score,10.0,0.04758967536388161
+WHO_matched,2,2,ridge logistic,0.01,0.04888745815090456
+WHO_matched,2,2,ridge logistic,0.1,0.044178757705677356
+WHO_matched,2,2,ridge logistic,1.0,0.0473948069678796
+WHO_matched,2,2,ridge logistic,10.0,0.05235857763429321
+WHO_matched,2,2,WHO + clinical,0.01,0.05337615462510719
+WHO_matched,2,2,WHO + clinical,0.1,0.04564175261446177
+WHO_matched,2,2,WHO + clinical,1.0,0.04056212342486701
+WHO_matched,2,2,WHO + clinical,10.0,0.04118574454893403
+WHO_matched,2,2,WHO + equal score,0.01,0.053211530873973956
+WHO_matched,2,2,WHO + equal score,0.1,0.045640281331724895
+WHO_matched,2,2,WHO + equal score,1.0,0.0433923212180631
+WHO_matched,2,2,WHO + equal score,10.0,0.04564644553560584
+WHO_matched,2,2,WHO + ridge logistic,0.01,0.04869790400718974
+WHO_matched,2,2,WHO + ridge logistic,0.1,0.04458689075511326
+WHO_matched,2,2,WHO + ridge logistic,1.0,0.048915799763549844
+WHO_matched,2,2,WHO + ridge logistic,10.0,0.05643385132384484
+WHO_matched,2,3,clinical,0.01,0.04997603636076505
+WHO_matched,2,3,clinical,0.1,0.04721692658071731
+WHO_matched,2,3,clinical,1.0,0.04668687806811885
+WHO_matched,2,3,clinical,10.0,0.04696070581083841
+WHO_matched,2,3,equal score,0.01,0.04975667998334717
+WHO_matched,2,3,equal score,0.1,0.04576644709227795
+WHO_matched,2,3,equal score,1.0,0.045189484911949844
+WHO_matched,2,3,equal score,10.0,0.04602109326133968
+WHO_matched,2,3,ridge logistic,0.01,0.04588764051942166
+WHO_matched,2,3,ridge logistic,0.1,0.04501878600789208
+WHO_matched,2,3,ridge logistic,1.0,0.05640211943228176
+WHO_matched,2,3,ridge logistic,10.0,0.06266178544139094
+WHO_matched,2,3,WHO + clinical,0.01,0.04970781211827823
+WHO_matched,2,3,WHO + clinical,0.1,0.0452436699596608
+WHO_matched,2,3,WHO + clinical,1.0,0.04391794938854296
+WHO_matched,2,3,WHO + clinical,10.0,0.044689252090084265
+WHO_matched,2,3,WHO + equal score,0.01,0.049495743248137374
+WHO_matched,2,3,WHO + equal score,0.1,0.044590091059544486
+WHO_matched,2,3,WHO + equal score,1.0,0.0444721443917826
+WHO_matched,2,3,WHO + equal score,10.0,0.04552095568562977
+WHO_matched,2,3,WHO + ridge logistic,0.01,0.0457658694210201
+WHO_matched,2,3,WHO + ridge logistic,0.1,0.04511990973153077
+WHO_matched,2,3,WHO + ridge logistic,1.0,0.057414528206469535
+WHO_matched,2,3,WHO + ridge logistic,10.0,0.06852029946175903
+WHO_matched,2,4,clinical,0.01,0.039298009491968204
+WHO_matched,2,4,clinical,0.1,0.03736470125259539
+WHO_matched,2,4,clinical,1.0,0.03638954800592679
+WHO_matched,2,4,clinical,10.0,0.037105753204146316
+WHO_matched,2,4,equal score,0.01,0.03921294151845841
+WHO_matched,2,4,equal score,0.1,0.03685816316364667
+WHO_matched,2,4,equal score,1.0,0.03660738372210145
+WHO_matched,2,4,equal score,10.0,0.03843288121732114
+WHO_matched,2,4,ridge logistic,0.01,0.0376076000544186
+WHO_matched,2,4,ridge logistic,0.1,0.035597161534222516
+WHO_matched,2,4,ridge logistic,1.0,0.039788351906999114
+WHO_matched,2,4,ridge logistic,10.0,0.05042869380912901
+WHO_matched,2,4,WHO + clinical,0.01,0.039102016356615386
+WHO_matched,2,4,WHO + clinical,0.1,0.035385699071150654
+WHO_matched,2,4,WHO + clinical,1.0,0.031838013372969064
+WHO_matched,2,4,WHO + clinical,10.0,0.033099378555792716
+WHO_matched,2,4,WHO + equal score,0.01,0.039020918152446155
+WHO_matched,2,4,WHO + equal score,0.1,0.035360420915768034
+WHO_matched,2,4,WHO + equal score,1.0,0.03386667966085722
+WHO_matched,2,4,WHO + equal score,10.0,0.0356448947998955
+WHO_matched,2,4,WHO + ridge logistic,0.01,0.0374729171556606
+WHO_matched,2,4,WHO + ridge logistic,0.1,0.0354819808595866
+WHO_matched,2,4,WHO + ridge logistic,1.0,0.03940684574248915
+WHO_matched,2,4,WHO + ridge logistic,10.0,0.04883166434470279
+IDH_matched,0,0,clinical,0.01,0.059592180322828404
+IDH_matched,0,0,clinical,0.1,0.05642741250269073
+IDH_matched,0,0,clinical,1.0,0.05605472182195371
+IDH_matched,0,0,clinical,10.0,0.05635052367578273
+IDH_matched,0,0,equal score,0.01,0.059434994610853664
+IDH_matched,0,0,equal score,0.1,0.05548267830285683
+IDH_matched,0,0,equal score,1.0,0.05435099893823605
+IDH_matched,0,0,equal score,10.0,0.054611489874102664
+IDH_matched,0,0,ridge logistic,0.01,0.055459549287833365
+IDH_matched,0,0,ridge logistic,0.1,0.050995617423367674
+IDH_matched,0,0,ridge logistic,1.0,0.05502863332869865
+IDH_matched,0,0,ridge logistic,10.0,0.06203289495286063
+IDH_matched,0,0,IDH + clinical,0.01,0.05727992797150272
+IDH_matched,0,0,IDH + clinical,0.1,0.05148025285539124
+IDH_matched,0,0,IDH + clinical,1.0,0.052494532763590486
+IDH_matched,0,0,IDH + clinical,10.0,0.05320118640746916
+IDH_matched,0,0,IDH + equal score,0.01,0.05716442937322569
+IDH_matched,0,0,IDH + equal score,0.1,0.05167010641096881
+IDH_matched,0,0,IDH + equal score,1.0,0.05316757098543728
+IDH_matched,0,0,IDH + equal score,10.0,0.05399158164601914
+IDH_matched,0,0,IDH + ridge logistic,0.01,0.05440170307773448
+IDH_matched,0,0,IDH + ridge logistic,0.1,0.05146222435902382
+IDH_matched,0,0,IDH + ridge logistic,1.0,0.05603818845646996
+IDH_matched,0,0,IDH + ridge logistic,10.0,0.06441113161050364
+IDH_matched,0,1,clinical,0.01,0.05837958270729977
+IDH_matched,0,1,clinical,0.1,0.05591720516723495
+IDH_matched,0,1,clinical,1.0,0.05653115544480145
+IDH_matched,0,1,clinical,10.0,0.05708985442519623
+IDH_matched,0,1,equal score,0.01,0.0580227191618912
+IDH_matched,0,1,equal score,0.1,0.05353717588482631
+IDH_matched,0,1,equal score,1.0,0.052196275575910715
+IDH_matched,0,1,equal score,10.0,0.052986920977271694
+IDH_matched,0,1,ridge logistic,0.01,0.05333318974584592
+IDH_matched,0,1,ridge logistic,0.1,0.05168694768583124
+IDH_matched,0,1,ridge logistic,1.0,0.057629579263050075
+IDH_matched,0,1,ridge logistic,10.0,0.06378483050480563
+IDH_matched,0,1,IDH + clinical,0.01,0.056397704457534885
+IDH_matched,0,1,IDH + clinical,0.1,0.05102340836054888
+IDH_matched,0,1,IDH + clinical,1.0,0.05109491523724607
+IDH_matched,0,1,IDH + clinical,10.0,0.05152766884667002
+IDH_matched,0,1,IDH + equal score,0.01,0.056071996579737306
+IDH_matched,0,1,IDH + equal score,0.1,0.049982263707196654
+IDH_matched,0,1,IDH + equal score,1.0,0.050150643594199164
+IDH_matched,0,1,IDH + equal score,10.0,0.0510054480734336
+IDH_matched,0,1,IDH + ridge logistic,0.01,0.0526042568365551
+IDH_matched,0,1,IDH + ridge logistic,0.1,0.052444486627100696
+IDH_matched,0,1,IDH + ridge logistic,1.0,0.06213174891765024
+IDH_matched,0,1,IDH + ridge logistic,10.0,0.0742301513712539
+IDH_matched,0,2,clinical,0.01,0.05193643093577288
+IDH_matched,0,2,clinical,0.1,0.04723728328396223
+IDH_matched,0,2,clinical,1.0,0.04523471059885281
+IDH_matched,0,2,clinical,10.0,0.04555637366013745
+IDH_matched,0,2,equal score,0.01,0.051768547216316435
+IDH_matched,0,2,equal score,0.1,0.0465168274986118
+IDH_matched,0,2,equal score,1.0,0.04476313481947596
+IDH_matched,0,2,equal score,10.0,0.04520610680551804
+IDH_matched,0,2,ridge logistic,0.01,0.04737127541272541
+IDH_matched,0,2,ridge logistic,0.1,0.041844217023043605
+IDH_matched,0,2,ridge logistic,1.0,0.047002092506432
+IDH_matched,0,2,ridge logistic,10.0,0.05046347993788814
+IDH_matched,0,2,IDH + clinical,0.01,0.05024396675307375
+IDH_matched,0,2,IDH + clinical,0.1,0.04273888309466369
+IDH_matched,0,2,IDH + clinical,1.0,0.04118128865576403
+IDH_matched,0,2,IDH + clinical,10.0,0.04182401533853857
+IDH_matched,0,2,IDH + equal score,0.01,0.05010421073248877
+IDH_matched,0,2,IDH + equal score,0.1,0.0429686808382146
+IDH_matched,0,2,IDH + equal score,1.0,0.04213025727434855
+IDH_matched,0,2,IDH + equal score,10.0,0.042849379919298665
+IDH_matched,0,2,IDH + ridge logistic,0.01,0.046611698469197105
+IDH_matched,0,2,IDH + ridge logistic,0.1,0.04239369470889892
+IDH_matched,0,2,IDH + ridge logistic,1.0,0.04780094007288524
+IDH_matched,0,2,IDH + ridge logistic,10.0,0.051485839489773595
+IDH_matched,0,3,clinical,0.01,0.05164662011295231
+IDH_matched,0,3,clinical,0.1,0.04712257985617498
+IDH_matched,0,3,clinical,1.0,0.04628147387349461
+IDH_matched,0,3,clinical,10.0,0.04668601835858205
+IDH_matched,0,3,equal score,0.01,0.05158482607389114
+IDH_matched,0,3,equal score,0.1,0.04734300576425265
+IDH_matched,0,3,equal score,1.0,0.04908167492542042
+IDH_matched,0,3,equal score,10.0,0.05116767685132192
+IDH_matched,0,3,ridge logistic,0.01,0.048895924269567924
+IDH_matched,0,3,ridge logistic,0.1,0.04374940599671337
+IDH_matched,0,3,ridge logistic,1.0,0.0467545458179647
+IDH_matched,0,3,ridge logistic,10.0,0.05293891399491942
+IDH_matched,0,3,IDH + clinical,0.01,0.04979767462383473
+IDH_matched,0,3,IDH + clinical,0.1,0.042609179309219015
+IDH_matched,0,3,IDH + clinical,1.0,0.04156080951450026
+IDH_matched,0,3,IDH + clinical,10.0,0.041819599772660955
+IDH_matched,0,3,IDH + equal score,0.01,0.049773754940857416
+IDH_matched,0,3,IDH + equal score,0.1,0.04366045373971075
+IDH_matched,0,3,IDH + equal score,1.0,0.04526686628758925
+IDH_matched,0,3,IDH + equal score,10.0,0.046904763285472495
+IDH_matched,0,3,IDH + ridge logistic,0.01,0.04791931655613275
+IDH_matched,0,3,IDH + ridge logistic,0.1,0.04379524439611072
+IDH_matched,0,3,IDH + ridge logistic,1.0,0.0469866503187694
+IDH_matched,0,3,IDH + ridge logistic,10.0,0.05235716332757038
+IDH_matched,0,4,clinical,0.01,0.04963361332227611
+IDH_matched,0,4,clinical,0.1,0.04658123983335949
+IDH_matched,0,4,clinical,1.0,0.04679931296291858
+IDH_matched,0,4,clinical,10.0,0.047423901627537034
+IDH_matched,0,4,equal score,0.01,0.04952214884659547
+IDH_matched,0,4,equal score,0.1,0.04588576461071762
+IDH_matched,0,4,equal score,1.0,0.04606460817869701
+IDH_matched,0,4,equal score,10.0,0.046926201665875654
+IDH_matched,0,4,ridge logistic,0.01,0.04653274458987195
+IDH_matched,0,4,ridge logistic,0.1,0.04457173666265211
+IDH_matched,0,4,ridge logistic,1.0,0.059188499257072515
+IDH_matched,0,4,ridge logistic,10.0,0.07267758104957163
+IDH_matched,0,4,IDH + clinical,0.01,0.04795333229301422
+IDH_matched,0,4,IDH + clinical,0.1,0.042047035012917115
+IDH_matched,0,4,IDH + clinical,1.0,0.041290488049779535
+IDH_matched,0,4,IDH + clinical,10.0,0.041593206461634225
+IDH_matched,0,4,IDH + equal score,0.01,0.04787427517622476
+IDH_matched,0,4,IDH + equal score,0.1,0.04227194571306144
+IDH_matched,0,4,IDH + equal score,1.0,0.04199310643783182
+IDH_matched,0,4,IDH + equal score,10.0,0.042483796370609415
+IDH_matched,0,4,IDH + ridge logistic,0.01,0.045662585185133574
+IDH_matched,0,4,IDH + ridge logistic,0.1,0.044646277761744145
+IDH_matched,0,4,IDH + ridge logistic,1.0,0.059229282611168776
+IDH_matched,0,4,IDH + ridge logistic,10.0,0.07425376632920586
+IDH_matched,1,0,clinical,0.01,0.04982639077662001
+IDH_matched,1,0,clinical,0.1,0.04636652723205042
+IDH_matched,1,0,clinical,1.0,0.04566973477710513
+IDH_matched,1,0,clinical,10.0,0.04667172094693877
+IDH_matched,1,0,equal score,0.01,0.04964505275071418
+IDH_matched,1,0,equal score,0.1,0.04557144581205449
+IDH_matched,1,0,equal score,1.0,0.04566637320127586
+IDH_matched,1,0,equal score,10.0,0.04719394904604562
+IDH_matched,1,0,ridge logistic,0.01,0.04542745846448776
+IDH_matched,1,0,ridge logistic,0.1,0.037155397741742036
+IDH_matched,1,0,ridge logistic,1.0,0.03839878356336475
+IDH_matched,1,0,ridge logistic,10.0,0.045915874099293603
+IDH_matched,1,0,IDH + clinical,0.01,0.04798056542212751
+IDH_matched,1,0,IDH + clinical,0.1,0.04122656962125084
+IDH_matched,1,0,IDH + clinical,1.0,0.040343933014948645
+IDH_matched,1,0,IDH + clinical,10.0,0.04134703878607608
+IDH_matched,1,0,IDH + equal score,0.01,0.04783235100563185
+IDH_matched,1,0,IDH + equal score,0.1,0.04159245553702303
+IDH_matched,1,0,IDH + equal score,1.0,0.04190520238784634
+IDH_matched,1,0,IDH + equal score,10.0,0.043099838720112915
+IDH_matched,1,0,IDH + ridge logistic,0.01,0.04449341138990598
+IDH_matched,1,0,IDH + ridge logistic,0.1,0.037235355498220137
+IDH_matched,1,0,IDH + ridge logistic,1.0,0.039733489650422
+IDH_matched,1,0,IDH + ridge logistic,10.0,0.04685295413627877
+IDH_matched,1,1,clinical,0.01,0.05069172999995016
+IDH_matched,1,1,clinical,0.1,0.04821986715707824
+IDH_matched,1,1,clinical,1.0,0.047191684191143606
+IDH_matched,1,1,clinical,10.0,0.047140720997729015
+IDH_matched,1,1,equal score,0.01,0.05056261584168167
+IDH_matched,1,1,equal score,0.1,0.04736341830791421
+IDH_matched,1,1,equal score,1.0,0.04603967747798541
+IDH_matched,1,1,equal score,10.0,0.046122581905234876
+IDH_matched,1,1,ridge logistic,0.01,0.04790411922121551
+IDH_matched,1,1,ridge logistic,0.1,0.044402254036652815
+IDH_matched,1,1,ridge logistic,1.0,0.05011180050281864
+IDH_matched,1,1,ridge logistic,10.0,0.058016773948681676
+IDH_matched,1,1,IDH + clinical,0.01,0.04963007258570425
+IDH_matched,1,1,IDH + clinical,0.1,0.04479966234516975
+IDH_matched,1,1,IDH + clinical,1.0,0.04328442771614279
+IDH_matched,1,1,IDH + clinical,10.0,0.04321747031510314
+IDH_matched,1,1,IDH + equal score,0.01,0.04952351733530652
+IDH_matched,1,1,IDH + equal score,0.1,0.044901012912742566
+IDH_matched,1,1,IDH + equal score,1.0,0.044115465000721714
+IDH_matched,1,1,IDH + equal score,10.0,0.044260517164032225
+IDH_matched,1,1,IDH + ridge logistic,0.01,0.047418402322711606
+IDH_matched,1,1,IDH + ridge logistic,0.1,0.04452131180320909
+IDH_matched,1,1,IDH + ridge logistic,1.0,0.05028063419703593
+IDH_matched,1,1,IDH + ridge logistic,10.0,0.06158959673720812
+IDH_matched,1,2,clinical,0.01,0.05139813865613246
+IDH_matched,1,2,clinical,0.1,0.04709499652645647
+IDH_matched,1,2,clinical,1.0,0.04533523691360055
+IDH_matched,1,2,clinical,10.0,0.04533509358816736
+IDH_matched,1,2,equal score,0.01,0.05126293299354153
+IDH_matched,1,2,equal score,0.1,0.046529434763669476
+IDH_matched,1,2,equal score,1.0,0.04636635888405877
+IDH_matched,1,2,equal score,10.0,0.04746683658258626
+IDH_matched,1,2,ridge logistic,0.01,0.04708573944239331
+IDH_matched,1,2,ridge logistic,0.1,0.042175109519650145
+IDH_matched,1,2,ridge logistic,1.0,0.05355212316699213
+IDH_matched,1,2,ridge logistic,10.0,0.06489113103323328
+IDH_matched,1,2,IDH + clinical,0.01,0.049754404809355834
+IDH_matched,1,2,IDH + clinical,0.1,0.042842583513429365
+IDH_matched,1,2,IDH + clinical,1.0,0.04140048645413322
+IDH_matched,1,2,IDH + clinical,10.0,0.041492949020089855
+IDH_matched,1,2,IDH + equal score,0.01,0.049637472667347464
+IDH_matched,1,2,IDH + equal score,0.1,0.04306973592283444
+IDH_matched,1,2,IDH + equal score,1.0,0.04322659954694804
+IDH_matched,1,2,IDH + equal score,10.0,0.044109436956393876
+IDH_matched,1,2,IDH + ridge logistic,0.01,0.04630549781685933
+IDH_matched,1,2,IDH + ridge logistic,0.1,0.042664688059208235
+IDH_matched,1,2,IDH + ridge logistic,1.0,0.053070215570374585
+IDH_matched,1,2,IDH + ridge logistic,10.0,0.06651352016111746
+IDH_matched,1,3,clinical,0.01,0.060739101264584865
+IDH_matched,1,3,clinical,0.1,0.05690909583272454
+IDH_matched,1,3,clinical,1.0,0.05622118025895408
+IDH_matched,1,3,clinical,10.0,0.056427537034749405
+IDH_matched,1,3,equal score,0.01,0.06047667933382417
+IDH_matched,1,3,equal score,0.1,0.055034446762182714
+IDH_matched,1,3,equal score,1.0,0.05254015802673421
+IDH_matched,1,3,equal score,10.0,0.05259018317810996
+IDH_matched,1,3,ridge logistic,0.01,0.055827281803010366
+IDH_matched,1,3,ridge logistic,0.1,0.05177180858721877
+IDH_matched,1,3,ridge logistic,1.0,0.05878797721024434
+IDH_matched,1,3,ridge logistic,10.0,0.0684527280426085
+IDH_matched,1,3,IDH + clinical,0.01,0.0583872897085378
+IDH_matched,1,3,IDH + clinical,0.1,0.05101906267487746
+IDH_matched,1,3,IDH + clinical,1.0,0.04946414054565069
+IDH_matched,1,3,IDH + clinical,10.0,0.04943061944553232
+IDH_matched,1,3,IDH + equal score,0.01,0.05817240859999475
+IDH_matched,1,3,IDH + equal score,0.1,0.05070592543052896
+IDH_matched,1,3,IDH + equal score,1.0,0.04918493005227773
+IDH_matched,1,3,IDH + equal score,10.0,0.049151524189823055
+IDH_matched,1,3,IDH + ridge logistic,0.01,0.0548613575381973
+IDH_matched,1,3,IDH + ridge logistic,0.1,0.05229277749445893
+IDH_matched,1,3,IDH + ridge logistic,1.0,0.058787344707705365
+IDH_matched,1,3,IDH + ridge logistic,10.0,0.06718933986052426
+IDH_matched,1,4,clinical,0.01,0.05881810494176117
+IDH_matched,1,4,clinical,0.1,0.052971767442454416
+IDH_matched,1,4,clinical,1.0,0.05218089260981399
+IDH_matched,1,4,clinical,10.0,0.05324121608183815
+IDH_matched,1,4,equal score,0.01,0.05867082391082496
+IDH_matched,1,4,equal score,0.1,0.052450014079909534
+IDH_matched,1,4,equal score,1.0,0.05253658717449838
+IDH_matched,1,4,equal score,10.0,0.05407496945632412
+IDH_matched,1,4,ridge logistic,0.01,0.054167104622979655
+IDH_matched,1,4,ridge logistic,0.1,0.0486094307202766
+IDH_matched,1,4,ridge logistic,1.0,0.055347189778691526
+IDH_matched,1,4,ridge logistic,10.0,0.06375568572543726
+IDH_matched,1,4,IDH + clinical,0.01,0.056183282498494025
+IDH_matched,1,4,IDH + clinical,0.1,0.047237313379428346
+IDH_matched,1,4,IDH + clinical,1.0,0.045686950182761615
+IDH_matched,1,4,IDH + clinical,10.0,0.046175625197349614
+IDH_matched,1,4,IDH + equal score,0.01,0.056084605485715845
+IDH_matched,1,4,IDH + equal score,0.1,0.04785385003139924
+IDH_matched,1,4,IDH + equal score,1.0,0.04852418919509471
+IDH_matched,1,4,IDH + equal score,10.0,0.050657493387046414
+IDH_matched,1,4,IDH + ridge logistic,0.01,0.052976273101743195
+IDH_matched,1,4,IDH + ridge logistic,0.1,0.04899421573346122
+IDH_matched,1,4,IDH + ridge logistic,1.0,0.05840069281543434
+IDH_matched,1,4,IDH + ridge logistic,10.0,0.07003079974360668
+IDH_matched,2,0,clinical,0.01,0.057298838544664686
+IDH_matched,2,0,clinical,0.1,0.052284798284957794
+IDH_matched,2,0,clinical,1.0,0.051646958275996024
+IDH_matched,2,0,clinical,10.0,0.052281843641894775
+IDH_matched,2,0,equal score,0.01,0.057174666631383854
+IDH_matched,2,0,equal score,0.1,0.05216671973371279
+IDH_matched,2,0,equal score,1.0,0.05297263725269552
+IDH_matched,2,0,equal score,10.0,0.05433161373590478
+IDH_matched,2,0,ridge logistic,0.01,0.054251813107540264
+IDH_matched,2,0,ridge logistic,0.1,0.050207649656400864
+IDH_matched,2,0,ridge logistic,1.0,0.05829461457343952
+IDH_matched,2,0,ridge logistic,10.0,0.06673054445144559
+IDH_matched,2,0,IDH + clinical,0.01,0.05524144790768928
+IDH_matched,2,0,IDH + clinical,0.1,0.047121404867467
+IDH_matched,2,0,IDH + clinical,1.0,0.045623289544970275
+IDH_matched,2,0,IDH + clinical,10.0,0.04590014879306668
+IDH_matched,2,0,IDH + equal score,0.01,0.05517947962190516
+IDH_matched,2,0,IDH + equal score,0.1,0.04802348040692117
+IDH_matched,2,0,IDH + equal score,1.0,0.04818817416393358
+IDH_matched,2,0,IDH + equal score,10.0,0.0490578433064034
+IDH_matched,2,0,IDH + ridge logistic,0.01,0.053386251495569775
+IDH_matched,2,0,IDH + ridge logistic,0.1,0.050334399609630626
+IDH_matched,2,0,IDH + ridge logistic,1.0,0.058147522794633345
+IDH_matched,2,0,IDH + ridge logistic,10.0,0.06933727205245509
+IDH_matched,2,1,clinical,0.01,0.04815581274343078
+IDH_matched,2,1,clinical,0.1,0.04669920707652081
+IDH_matched,2,1,clinical,1.0,0.047261082581973125
+IDH_matched,2,1,clinical,10.0,0.047841570544105115
+IDH_matched,2,1,equal score,0.01,0.04808059837230494
+IDH_matched,2,1,equal score,0.1,0.04629436492422021
+IDH_matched,2,1,equal score,1.0,0.04594399639288299
+IDH_matched,2,1,equal score,10.0,0.04624939072404685
+IDH_matched,2,1,ridge logistic,0.01,0.04617869604752795
+IDH_matched,2,1,ridge logistic,0.1,0.04377074927521082
+IDH_matched,2,1,ridge logistic,1.0,0.05005636319328751
+IDH_matched,2,1,ridge logistic,10.0,0.06596009549129345
+IDH_matched,2,1,IDH + clinical,0.01,0.04738935634368143
+IDH_matched,2,1,IDH + clinical,0.1,0.04533918754159431
+IDH_matched,2,1,IDH + clinical,1.0,0.046712799823939694
+IDH_matched,2,1,IDH + clinical,10.0,0.047479846857111645
+IDH_matched,2,1,IDH + equal score,0.01,0.047339492676723306
+IDH_matched,2,1,IDH + equal score,0.1,0.045605497251074524
+IDH_matched,2,1,IDH + equal score,1.0,0.047602236035844736
+IDH_matched,2,1,IDH + equal score,10.0,0.048612216892455755
+IDH_matched,2,1,IDH + ridge logistic,0.01,0.04596761077343767
+IDH_matched,2,1,IDH + ridge logistic,0.1,0.04478041173310513
+IDH_matched,2,1,IDH + ridge logistic,1.0,0.04979094446542697
+IDH_matched,2,1,IDH + ridge logistic,10.0,0.06224489390037156
+IDH_matched,2,2,clinical,0.01,0.05662401684125773
+IDH_matched,2,2,clinical,0.1,0.0523103820764493
+IDH_matched,2,2,clinical,1.0,0.050992895351658664
+IDH_matched,2,2,clinical,10.0,0.051087104169524424
+IDH_matched,2,2,equal score,0.01,0.05647748437015606
+IDH_matched,2,2,equal score,0.1,0.05151043606569844
+IDH_matched,2,2,equal score,1.0,0.0498702615498167
+IDH_matched,2,2,equal score,10.0,0.05003213278428709
+IDH_matched,2,2,ridge logistic,0.01,0.05331841560098949
+IDH_matched,2,2,ridge logistic,0.1,0.05023148581484108
+IDH_matched,2,2,ridge logistic,1.0,0.06013120952781198
+IDH_matched,2,2,ridge logistic,10.0,0.07162064880742404
+IDH_matched,2,2,IDH + clinical,0.01,0.05492721643961726
+IDH_matched,2,2,IDH + clinical,0.1,0.04953500634835547
+IDH_matched,2,2,IDH + clinical,1.0,0.048848434937056075
+IDH_matched,2,2,IDH + clinical,10.0,0.04897817770548233
+IDH_matched,2,2,IDH + equal score,0.01,0.05481965149817821
+IDH_matched,2,2,IDH + equal score,0.1,0.0494794502971482
+IDH_matched,2,2,IDH + equal score,1.0,0.04941093479846495
+IDH_matched,2,2,IDH + equal score,10.0,0.04984915609310078
+IDH_matched,2,2,IDH + ridge logistic,0.01,0.05268060664392619
+IDH_matched,2,2,IDH + ridge logistic,0.1,0.05124934955957385
+IDH_matched,2,2,IDH + ridge logistic,1.0,0.06025720022686162
+IDH_matched,2,2,IDH + ridge logistic,10.0,0.07175190390597126
+IDH_matched,2,3,clinical,0.01,0.051891589106397046
+IDH_matched,2,3,clinical,0.1,0.04846005010424229
+IDH_matched,2,3,clinical,1.0,0.04888027830420652
+IDH_matched,2,3,clinical,10.0,0.049946137960352514
+IDH_matched,2,3,equal score,0.01,0.05172929226186837
+IDH_matched,2,3,equal score,0.1,0.04776652566777633
+IDH_matched,2,3,equal score,1.0,0.04901094597963946
+IDH_matched,2,3,equal score,10.0,0.051147916219764535
+IDH_matched,2,3,ridge logistic,0.01,0.04888285128749861
+IDH_matched,2,3,ridge logistic,0.1,0.04721478855170663
+IDH_matched,2,3,ridge logistic,1.0,0.056367781736516485
+IDH_matched,2,3,ridge logistic,10.0,0.0653058525832841
+IDH_matched,2,3,IDH + clinical,0.01,0.050191622108597844
+IDH_matched,2,3,IDH + clinical,0.1,0.04401762824641734
+IDH_matched,2,3,IDH + clinical,1.0,0.04352764075752446
+IDH_matched,2,3,IDH + clinical,10.0,0.04421121135264491
+IDH_matched,2,3,IDH + equal score,0.01,0.0500542436883887
+IDH_matched,2,3,IDH + equal score,0.1,0.0442087931726281
+IDH_matched,2,3,IDH + equal score,1.0,0.045038977446247686
+IDH_matched,2,3,IDH + equal score,10.0,0.04641367064526347
+IDH_matched,2,3,IDH + ridge logistic,0.01,0.04805574219533132
+IDH_matched,2,3,IDH + ridge logistic,0.1,0.047263545261329594
+IDH_matched,2,3,IDH + ridge logistic,1.0,0.05660325680892658
+IDH_matched,2,3,IDH + ridge logistic,10.0,0.06581954222052892
+IDH_matched,2,4,clinical,0.01,0.05696904982737275
+IDH_matched,2,4,clinical,0.1,0.05200437783381054
+IDH_matched,2,4,clinical,1.0,0.052054798460216066
+IDH_matched,2,4,clinical,10.0,0.05346404640029903
+IDH_matched,2,4,equal score,0.01,0.05680871145386956
+IDH_matched,2,4,equal score,0.1,0.05119459888994585
+IDH_matched,2,4,equal score,1.0,0.051505814030579196
+IDH_matched,2,4,equal score,10.0,0.053260723876256244
+IDH_matched,2,4,ridge logistic,0.01,0.052457850126261064
+IDH_matched,2,4,ridge logistic,0.1,0.04738071009108099
+IDH_matched,2,4,ridge logistic,1.0,0.05999005433811472
+IDH_matched,2,4,ridge logistic,10.0,0.07777417509839624
+IDH_matched,2,4,IDH + clinical,0.01,0.05407489780136555
+IDH_matched,2,4,IDH + clinical,0.1,0.043975995453364315
+IDH_matched,2,4,IDH + clinical,1.0,0.041880518823200985
+IDH_matched,2,4,IDH + clinical,10.0,0.042527010527655035
+IDH_matched,2,4,IDH + equal score,0.01,0.05397196576603051
+IDH_matched,2,4,IDH + equal score,0.1,0.04432899711254604
+IDH_matched,2,4,IDH + equal score,1.0,0.04174667535391541
+IDH_matched,2,4,IDH + equal score,10.0,0.04179363568746703
+IDH_matched,2,4,IDH + ridge logistic,0.01,0.050982922175801436
+IDH_matched,2,4,IDH + ridge logistic,0.1,0.04660620826856448
+IDH_matched,2,4,IDH + ridge logistic,1.0,0.05886058602860811
+IDH_matched,2,4,IDH + ridge logistic,10.0,0.0773963495176183
+CGGA693_all,-1,-1,clinical,0.01,0.053186091708259914
+CGGA693_all,-1,-1,clinical,0.1,0.04867200861421513
+CGGA693_all,-1,-1,clinical,1.0,0.04764358677194356
+CGGA693_all,-1,-1,clinical,10.0,0.04774625550720705
+CGGA693_all,-1,-1,equal score,0.01,0.05295686279785374
+CGGA693_all,-1,-1,equal score,0.1,0.04764254410956533
+CGGA693_all,-1,-1,equal score,1.0,0.04738389606844139
+CGGA693_all,-1,-1,equal score,10.0,0.04804771328989136
+CGGA693_all,-1,-1,ridge logistic,0.01,0.04849635821854137
+CGGA693_all,-1,-1,ridge logistic,0.1,0.04506387755142193
+CGGA693_all,-1,-1,ridge logistic,1.0,0.05157262530189701
+CGGA693_all,-1,-1,ridge logistic,10.0,0.056700229979855854
+CGGA325,-1,-1,clinical,0.01,0.053186091708259914
+CGGA325,-1,-1,clinical,0.1,0.04867200861421513
+CGGA325,-1,-1,clinical,1.0,0.04764358677194356
+CGGA325,-1,-1,clinical,10.0,0.04774625550720705
+CGGA325,-1,-1,equal score,0.01,0.05295686279785374
+CGGA325,-1,-1,equal score,0.1,0.04764254410956533
+CGGA325,-1,-1,equal score,1.0,0.04738389606844139
+CGGA325,-1,-1,equal score,10.0,0.04804771328989136
+CGGA325,-1,-1,ridge logistic,0.01,0.04849635821854137
+CGGA325,-1,-1,ridge logistic,0.1,0.04506387755142193
+CGGA325,-1,-1,ridge logistic,1.0,0.05157262530189701
+CGGA325,-1,-1,ridge logistic,10.0,0.056700229979855854
+CGGA693_IDH_matched,-1,-1,IDH + clinical,0.01,0.05095206894306951
+CGGA693_IDH_matched,-1,-1,IDH + clinical,0.1,0.04337049350026128
+CGGA693_IDH_matched,-1,-1,IDH + clinical,1.0,0.04165124863149542
+CGGA693_IDH_matched,-1,-1,IDH + clinical,10.0,0.041527826894950916
+CGGA693_IDH_matched,-1,-1,IDH + equal score,0.01,0.05080428513412557
+CGGA693_IDH_matched,-1,-1,IDH + equal score,0.1,0.04368271671065312
+CGGA693_IDH_matched,-1,-1,IDH + equal score,1.0,0.042754817849842065
+CGGA693_IDH_matched,-1,-1,IDH + equal score,10.0,0.04288702896594763
+CGGA693_IDH_matched,-1,-1,IDH + ridge logistic,0.01,0.047743721439848
+CGGA693_IDH_matched,-1,-1,IDH + ridge logistic,0.1,0.043981725994111924
+CGGA693_IDH_matched,-1,-1,IDH + ridge logistic,1.0,0.04977726577112702
+CGGA693_IDH_matched,-1,-1,IDH + ridge logistic,10.0,0.05618586632307646
+CGGA325_IDH_matched,-1,-1,IDH + clinical,0.01,0.05095206894306951
+CGGA325_IDH_matched,-1,-1,IDH + clinical,0.1,0.04337049350026128
+CGGA325_IDH_matched,-1,-1,IDH + clinical,1.0,0.04165124863149542
+CGGA325_IDH_matched,-1,-1,IDH + clinical,10.0,0.041527826894950916
+CGGA325_IDH_matched,-1,-1,IDH + equal score,0.01,0.05080428513412557
+CGGA325_IDH_matched,-1,-1,IDH + equal score,0.1,0.04368271671065312
+CGGA325_IDH_matched,-1,-1,IDH + equal score,1.0,0.042754817849842065
+CGGA325_IDH_matched,-1,-1,IDH + equal score,10.0,0.04288702896594763
+CGGA325_IDH_matched,-1,-1,IDH + ridge logistic,0.01,0.047743721439848
+CGGA325_IDH_matched,-1,-1,IDH + ridge logistic,0.1,0.043981725994111924
+CGGA325_IDH_matched,-1,-1,IDH + ridge logistic,1.0,0.04977726577112702
+CGGA325_IDH_matched,-1,-1,IDH + ridge logistic,10.0,0.05618586632307646

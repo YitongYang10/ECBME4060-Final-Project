@@ -1,0 +1,10 @@
+run,model,repeat,fold,reference_ridge,colab_ridge,group,max_abs_gene_coef_ref,max_abs_gene_coef_colab,C_delta
+WHO_matched,WHO + Group Cox,0,0,0.001,0.01,0.08,0.0,0.0,0.0
+WHO_matched,WHO + Group Cox,1,0,0.001,0.01,0.08,0.0,0.0,0.0
+WHO_matched,WHO + context interaction,1,0,0.001,0.01,0.08,0.0,0.0,0.0
+IDH_matched,IDH + Group Cox,2,2,0.01,0.5,0.08,0.0,0.0,0.0
+WHO_purity_matched,WHO + Group Cox,0,3,0.001,0.01,0.08,0.0,0.0,0.0006313131313130382
+WHO_purity_matched,WHO + Group Cox,0,4,0.001,0.5,0.08,0.0,0.0,0.0
+WHO_purity_matched,WHO + Group Cox,1,1,0.01,0.001,0.08,0.0,0.0,0.0
+WHO_purity_matched,WHO + Group Cox,2,2,0.001,0.01,0.08,0.0,0.0,0.0
+WHO_purity_matched,WHO + Group Cox,2,4,0.001,0.01,0.08,0.0,0.0,0.0

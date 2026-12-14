@@ -1,0 +1,17 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "statsmodels": "0.14.6",
+  "seed": 4762,
+  "repeats": 3,
+  "outer": 5,
+  "inner": 3,
+  "raw_CGGA325_available": true,
+  "outer_fits": 375,
+  "max_outer_residual": 1.9841078891088534e-06,
+  "max_saved_inner_residual": 1.999963559710943e-06,
+  "status": "computed; see replay and final audit documentation"
+}

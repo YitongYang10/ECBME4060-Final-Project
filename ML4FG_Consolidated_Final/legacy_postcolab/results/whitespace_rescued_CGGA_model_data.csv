@@ -1,0 +1,5 @@
+sample,Gender,age,time,event,grade_num,qc_flag
+CGGA_P131,Female ,45.0,1596.0,0.0,3,False
+CGGA_P147,Male ,52.0,863.0,1.0,2,False
+CGGA_P156,Male ,30.0,1488.0,0.0,2,False
+CGGA_P179,Female ,53.0,1454.0,0.0,2,False

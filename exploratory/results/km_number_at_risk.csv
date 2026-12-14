@@ -1,0 +1,37 @@
+population,score_group,year,number_at_risk
+All TCGA-LGG,Low,0,255
+All TCGA-LGG,Low,1,195
+All TCGA-LGG,Low,2,113
+All TCGA-LGG,Low,3,70
+All TCGA-LGG,Low,4,38
+All TCGA-LGG,Low,5,29
+All TCGA-LGG,High,0,255
+All TCGA-LGG,High,1,198
+All TCGA-LGG,High,2,127
+All TCGA-LGG,High,3,87
+All TCGA-LGG,High,4,52
+All TCGA-LGG,High,5,36
+IDH-mutant,Low,0,178
+IDH-mutant,Low,1,146
+IDH-mutant,Low,2,94
+IDH-mutant,Low,3,62
+IDH-mutant,Low,4,32
+IDH-mutant,Low,5,26
+IDH-mutant,High,0,231
+IDH-mutant,High,1,183
+IDH-mutant,High,2,120
+IDH-mutant,High,3,83
+IDH-mutant,High,4,49
+IDH-mutant,High,5,35
+IDH-wildtype,Low,0,77
+IDH-wildtype,Low,1,49
+IDH-wildtype,Low,2,19
+IDH-wildtype,Low,3,8
+IDH-wildtype,Low,4,6
+IDH-wildtype,Low,5,3
+IDH-wildtype,High,0,22
+IDH-wildtype,High,1,13
+IDH-wildtype,High,2,6
+IDH-wildtype,High,3,3
+IDH-wildtype,High,4,2
+IDH-wildtype,High,5,1

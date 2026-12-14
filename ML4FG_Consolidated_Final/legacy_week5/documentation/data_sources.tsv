@@ -1,0 +1,11 @@
+file	source	Drive file ID
+LGG_model_data.csv	Prior ML4FG_Submission/datasets	1dab0A8XskaN-OCzfRaHUFxxP0JuL2j3-
+GBM_model_data.csv	Prior ML4FG_Submission/datasets	1Mfds83HNBaTkRimNPP-WQaF2xwOyRTpU
+CGGA_model_data.csv	Prior ML4FG_Submission/datasets	1XCJSgAAQKy4BY4RewOWjAyhYJCYekhTC
+CGGA_IV_model_data.csv	Prior ML4FG_Submission/datasets	1J7h3k1YKrNvsNz4Z14ANLW_1M9okZ_iA
+signature_definition.json	Prior ML4FG_Submission/datasets	12s8ATE2AIC2i5fOIy2DMs8-1ye1SJsR5
+neftel_signature_detection_by_gene.csv	Prior ML4FG_Submission/datasets	1GM54YygVJwfWx8cfiwVMJ9S078oOBcsd
+tcga_molecular_matched_samples.csv	Lab Week5/molecular/tables	1BuyGhwNcbzKOpkPy4rE2aE03qBa8j0E_
+cgga325_primary_sample_analysis.csv	Lab Week5/new_data/tables	124SLBBxiEv3ngN66OdtVBM3mjNkrnJjq
+cgga693_raw_count_sample_metrics.csv	Lab Week5/new_data/tables	1xJrNlDUcDWJb6cXWigT8J0PM97cdIYkm
+CGGA.mRNAseq_325.RSEM-genes.20200506.txt.zip	User-provided original CGGA release; matched Week5 archived SHA256	User attachment

@@ -1,0 +1,6 @@
+file,rows,max_abs_numeric_difference,status
+new_folds.csv,180,0.0,pass
+new_tuning.csv,960,0.0,pass
+new_coefficients.csv,4515,0.0,pass
+new_predictions.csv,17208,0.0,pass
+new_repeats.csv,36,0.0,pass
