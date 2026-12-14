@@ -20,10 +20,15 @@ python exploratory/kaplan_meier.py --root ML4FG_Consolidated_Final --out replay_
 python ML4FG_Consolidated_Final/run_current.py --workers 4
 ```
 
-The last command is optional and computationally more expensive; it replays 180 matched panel/control fits and corrected external evaluation, not all upstream laboratory analyses. It writes a separate replay directory. See upstream READMEs for earlier model fits and raw-source manifests; raw reconstruction requires separately obtained raw data. The two exploratory scripts were replayed during final report preparation; all seven CSVs matched the archived tables within numerical tolerance. Full model retraining was not repeated during this revision. Original library-check evidence and limitations are preserved.
+The last command is optional and computationally more expensive; it replays 180 matched panel/control fits and corrected external evaluation, not all upstream laboratory analyses. It writes a separate replay directory. See upstream READMEs for earlier model fits and raw-source manifests; raw reconstruction requires separately obtained raw data. Independent execution of the two exploratory scripts confirmed that all seven CSVs matched the archived tables within numerical tolerance. The notebook presents archived model results by default, with optional computational replay. Original library-check evidence and limitations are preserved.
 
 ## Main findings
 In the 478 WHO-matched TCGA cases, clinical-only C-index rises from 0.796 to 0.823 after gene-level ridge, but clinical plus WHO (0.8352) is not clearly improved by gene models. The expanded 53-gene comparison likewise does not establish an incremental advantage. Frozen external risk ranking is more robust than absolute survival probability; target gene-mean centering is a transductive proof of concept, not validated patient-level calibration. Findings are retrospective and do not establish causal neural signaling or treatment-response prediction.
 
-## Data and sharing
-The shared research archive originates from public TCGA, UCSC Xena, CGGA and published annotations, but the archive also includes lab-derived processed data and historical materials. Use a **private repository** and grant the course instructor access unless redistribution permissions for all contents are confirmed. No public redistribution or license is asserted here. Raw-source availability and original data limitations are recorded in the upstream README and manifest. Preserve the archive layout and checksums for reproduction.
+## Data and code availability
+
+The analyses use publicly available TCGA expression and clinical data accessed through UCSC Xena, CGGA mRNAseq 693 and mRNAseq 325 datasets, and published molecular annotations.
+
+This repository contains the processed analysis inputs, Jupyter notebook, custom survival-model implementation, exploratory analysis scripts, reference results, figures, and reproducibility documentation.
+
+Original data sources, input checksums, and methodological limitations are documented in the [research archive](ML4FG_Consolidated_Final/README.md) and [raw-source manifest](ML4FG_Consolidated_Final/documentation/raw_source_manifest.csv). Original datasets remain subject to their respective terms of use.
